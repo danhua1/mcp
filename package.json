@@ -1,0 +1,31 @@
+{
+  "name": "fund-estimate-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for querying fund estimates by code",
+  "type": "module",
+  "main": "dist/stdio.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev:stdio": "tsx src/stdio.ts",
+    "dev:sse": "tsx src/sse.ts",
+    "start:stdio": "node dist/stdio.js",
+    "start:sse": "node dist/sse.js"
+  },
+  "keywords": [
+    "mcp",
+    "fund",
+    "typescript"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "express": "^4.21.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.3"
+  }
+}
